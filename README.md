@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI application security market is estimated at **$3.5B–$5B in 2026–2027** and is projected to grow at over **30% CAGR** as enterprises deploy agentic workflows and RAG pipelines into production. The market is **moderately fragmented**, featuring a mix of hyperscale cybersecurity acquirers (Palo Alto Networks, Google/Wiz, Cisco, Check Point, F5) consolidating point solutions alongside specialized, fast-growing startups.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palo Alto Networks AI Application Security (Prisma AIRS)](https://www.paloaltonetworks.com/ai-security/prisma-airs)**  
-
-  End-to-end enterprise AI security platform providing AI posture management, model supply-chain scanning, automated AI red teaming, and real-time runtime protection across AI applications and agents.
-
-
-
-- **[Protect AI](https://protectai.com)**  
-
-  Comprehensive MLSecOps and AI application security platform offering model scanning, AI Bill of Materials (AI-BOM), LLM vulnerability assessment, and runtime defense.
-
-
-
-- **[Lakera](https://lakera.ai)**  
-
-  Low-latency AI application firewall protecting LLM-powered apps against prompt injection, jailbreaks, system prompt extraction, and PII leakage.
-
-
-
-- **[HiddenLayer](https://hiddenlayer.com)**  
-
-  Machine learning detection and response (MLDR) platform safeguarding AI applications and models against adversarial manipulation, model theft, and supply-chain tampering.
-
-
-
-- **[Wiz for AI](https://wiz.io)**  
-
-  Cloud-native AI Security Posture Management (AI-SPM) that discovers shadow AI services, maps toxic cloud-to-AI attack paths, and secures training data and model endpoints.
-
-
-
-- **[CalypsoAI](https://calypsoai.com)**  
-
-  Enterprise AI security and governance suite combining model-agnostic runtime guardrails, continuous red-teaming, and regulatory compliance controls.
-
-
-
-- **[Robust Intelligence (Cisco)](https://robustintelligence.com)**  
-
-  Automated AI validation and runtime firewall solution that stress-tests models and applications for security and integrity flaws prior to production deployment.
-
-
-
-- **[Arthur Shield](https://arthur.ai)**  
-
-  Real-time LLM firewall and observability layer detecting hallucinations, toxic outputs, PII exposure, and prompt attacks in production AI applications.
-
-
-
-- **[Aporia](https://aporia.com)**  
-
-  Real-time AI guardrails and monitoring platform enabling teams to enforce customizable safety, privacy, and compliance policies across generative AI apps.
-
-
-
-- **[Patronus AI](https://patronus.ai)**  
-
-  Automated AI evaluation and real-time guardrail platform designed to catch hallucinations, copyright risks, and policy violations in enterprise LLM applications.
+| Platform | Description | Starting Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Wiz for AI](https://wiz.io)** | Cloud-native AI Security Posture Management (AI-SPM) that discovers shadow AI services, maps toxic cloud-to-AI attack paths, and secures training data and model endpoints. | `$2,000/mo` (`$24k/yr` per 100 workloads) | Guided PoC / API risk assessment | `$1B+ ARR ($32B acq. by Google)` |
+| **[Palo Alto Networks AI Application Security (Prisma AIRS)](https://www.paloaltonetworks.com/ai-security/prisma-airs)** | End-to-end enterprise AI security platform providing AI posture management, model supply-chain scanning, automated AI red teaming, and real-time runtime protection across AI applications and agents. | `$2,000/mo` (credit-based NGFW/cloud tier) | Cloud marketplace PoC credits | `$100M+ ARR (PANW parent)` |
+| **[Protect AI](https://protectai.com)** | Comprehensive MLSecOps and AI application security platform offering model scanning, AI Bill of Materials (AI-BOM), LLM vulnerability assessment, and runtime defense. | `$2,000/mo` (via Prisma AIRS credits) | Open-source tools (ModelScan / LLM Guard) | `$500M–$700M acq. ($400M val.)` |
+| **[Robust Intelligence (Cisco)](https://robustintelligence.com)** | Automated AI validation and runtime firewall solution that stress-tests models and applications for security and integrity flaws prior to production deployment. | `$1,500/mo` (Cisco AI Defense est.) | Guided PoC & red-team assessment | `$400M acq. by Cisco` |
+| **[Patronus AI](https://patronus.ai)** | Automated AI evaluation and real-time guardrail platform designed to catch hallucinations, copyright risks, and policy violations in enterprise LLM applications. | `$500/mo` (enterprise eval tier) | Guided demo / limited evaluator calls | `$250M–$500M valuation` |
+| **[HiddenLayer](https://hiddenlayer.com)** | Machine learning detection and response (MLDR) platform safeguarding AI applications and models against adversarial manipulation, model theft, and supply-chain tampering. | `$1,500/mo` (enterprise MLDR tier) | Guided PoC & attack simulation demo | `~$35M est. ARR ($200M+ val.)` |
+| **[Lakera](https://lakera.ai)** | Low-latency AI application firewall protecting LLM-powered apps against prompt injection, jailbreaks, system prompt extraction, and PII leakage. | `$500/mo` (Pro/Ent); `$0/mo` (Community) | Up to 10,000 requests/mo (~8k tokens) | `$100M–$250M val. (acq. Check Point)` |
+| **[CalypsoAI](https://calypsoai.com)** | Enterprise AI security and governance suite combining model-agnostic runtime guardrails, continuous red-teaming, and regulatory compliance controls. | `$1,000/mo` (enterprise guardrail tier) | Guided staging PoC & live demo | `$180M acq. by F5 ($15M+ est. ARR)` |
+| **[Arthur Shield](https://arthur.ai)** | Real-time LLM firewall and observability layer detecting hallucinations, toxic outputs, PII exposure, and prompt attacks in production AI applications. | `$60/mo` (Premium); `$0/mo` (Free) | Up to 4 use cases, unlimited seats, 7-day retention | `~$65.7M raised` |
+| **[Aporia](https://aporia.com)** | Real-time AI guardrails and monitoring platform enabling teams to enforce customizable safety, privacy, and compliance policies across generative AI apps. | `$500/mo` (Starter/Scaler est.) | 14-day free trial (Starter plan) | `$100M val. ($50M acq. by Coralogix)` |
 
 
 
