@@ -4,6 +4,12 @@
 
 # Awesome AI Application Security
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 **Curated List of AI Application Security SaaS Platforms & Open-Source LLM Security Tools**  
 *Focused on LLM Vulnerability Scanning, Adversarial Red Teaming, Prompt Injection Defense & Runtime Guardrails*  
 **Last updated: January 2027**
@@ -28,23 +34,23 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
 
 
-
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI application security market is estimated at **$3.5B–$5B in 2026–2027** and is projected to grow at over **30% CAGR** as enterprises deploy agentic workflows and RAG pipelines into production. The market is **moderately fragmented**, featuring a mix of hyperscale cybersecurity acquirers (Palo Alto Networks, Google/Wiz, Cisco, Check Point, F5) consolidating point solutions alongside specialized, fast-growing startups.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -63,7 +69,7 @@ The global AI application security market is estimated at **$3.5B–$5B in 2026�
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Promptfoo](https://github.com/promptfoo/promptfoo)** [![GitHub stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
   Open-source CLI and CI/CD evaluation framework for red-teaming prompts, RAG pipelines, and LLM applications against OWASP LLM Top 10 and MITRE ATLAS risks.
@@ -122,7 +128,7 @@ The global AI application security market is estimated at **$3.5B–$5B in 2026�
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -140,7 +146,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -159,3 +165,13 @@ Star the repo if you find it useful!
 **Made for AppSec engineers, AI developers, DevSecOps teams, and open-source builders.**  
 
 Let's make AI applications more secure, transparent, and trustworthy.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Application-Security&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Application-Security&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Application Security**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and community.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-ishandutta2007-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007)
