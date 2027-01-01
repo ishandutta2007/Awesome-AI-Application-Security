@@ -1,14 +1,14 @@
-# Awesome-AI-Application-Security
+<div align="center">
 
-## Top AI Application Security Ecosystem
+![Awesome AI Application Security Banner](assets/banner.svg)
 
+# Awesome AI Application Security
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on AI Application Security, LLM Vulnerability Scanning, Red Teaming & Runtime Defense*  
-
+**Curated List of AI Application Security SaaS Platforms & Open-Source LLM Security Tools**  
+*Focused on LLM Vulnerability Scanning, Adversarial Red Teaming, Prompt Injection Defense & Runtime Guardrails*  
 **Last updated: January 2027**
+
+</div>
 
 
 
