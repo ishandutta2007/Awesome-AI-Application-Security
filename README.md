@@ -71,55 +71,55 @@ The global AI application security market is estimated at **$3.5B–$5B in 2026�
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Promptfoo](https://github.com/promptfoo/promptfoo)** [![GitHub stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
+- **[Promptfoo](https://github.com/promptfoo/promptfoo)** [![GitHub_Stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
   Open-source CLI and CI/CD evaluation framework for red-teaming prompts, RAG pipelines, and LLM applications against OWASP LLM Top 10 and MITRE ATLAS risks.
 
-- **[DeepEval](https://github.com/confident-ai/deepeval)** [![GitHub stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social&color=white)](https://github.com/confident-ai/deepeval/stargazers)  
+- **[DeepEval](https://github.com/confident-ai/deepeval)** [![GitHub_Stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social&color=white)](https://github.com/confident-ai/deepeval/stargazers)  
   Open-source LLM evaluation and red-teaming framework supporting 50+ vulnerability checks—including bias, PII leakage, SQL injection, and MCP risks—inside pytest CI/CD pipelines.
 
-- **[NVIDIA garak](https://github.com/NVIDIA/garak)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
+- **[NVIDIA garak](https://github.com/NVIDIA/garak)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
   Open-source LLM vulnerability scanner and red-teaming toolkit featuring dozens of probe families to test AI applications for prompt injection, jailbreaks, data leakage, and hallucination.
 
-- **[Tencent AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)** [![GitHub stars](https://img.shields.io/github/stars/Tencent/AI-Infra-Guard?style=social&color=white)](https://github.com/Tencent/AI-Infra-Guard/stargazers)  
+- **[Tencent AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)** [![GitHub_Stars](https://img.shields.io/github/stars/Tencent/AI-Infra-Guard?style=social&color=white)](https://github.com/Tencent/AI-Infra-Guard/stargazers)  
   Full-stack open-source AI red-teaming and infrastructure scanner covering LLM jailbreak evaluation, MCP scanning, and AI deployment misconfigurations.
 
-- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
+- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
   Programmable open-source toolkit for adding topical, safety, and security rails to LLM-powered applications using Colang workflows.
 
-- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
+- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
   Open-source Python framework for adding structural, type, and security validators to LLM inputs and outputs to prevent PII leakage, toxicity, and prompt injection.
 
-- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub_Stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
   Open-source testing and quality assurance framework that automatically scans LLM and ML applications for prompt injection, sensitive data disclosure, hallucinations, and bias.
 
-- **[Meta Purple Llama (CyberSecEval & Llama Guard)](https://github.com/meta-llama/PurpleLlama)** [![GitHub stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=social&color=white)](https://github.com/meta-llama/PurpleLlama/stargazers)  
+- **[Meta Purple Llama (CyberSecEval & Llama Guard)](https://github.com/meta-llama/PurpleLlama)** [![GitHub_Stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=social&color=white)](https://github.com/meta-llama/PurpleLlama/stargazers)  
   Open-source trust and safety suite providing Llama Guard input/output classifiers, Prompt Guard injection detectors, and CyberSecEval benchmarks for AI applications.
 
-- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
   Modular open-source security toolkit offering pre- and post-inference scanners for prompt injection, PII anonymization, secrets detection, and toxic output filtering.
 
-- **[Agentic Security](https://github.com/msoedov/agentic_security)** [![GitHub stars](https://img.shields.io/github/stars/msoedov/agentic_security?style=social&color=white)](https://github.com/msoedov/agentic_security/stargazers)  
+- **[Agentic Security](https://github.com/msoedov/agentic_security)** [![GitHub_Stars](https://img.shields.io/github/stars/msoedov/agentic_security?style=social&color=white)](https://github.com/msoedov/agentic_security/stargazers)  
   Open-source agentic LLM vulnerability scanner and fuzzing harness for testing endpoints and MCP servers against prompt injection, data exfiltration, and tool misuse.
 
-- **[FuzzyAI](https://github.com/cyberark/FuzzyAI)** [![GitHub stars](https://img.shields.io/github/stars/cyberark/FuzzyAI?style=social&color=white)](https://github.com/cyberark/FuzzyAI/stargazers)  
+- **[FuzzyAI](https://github.com/cyberark/FuzzyAI)** [![GitHub_Stars](https://img.shields.io/github/stars/cyberark/FuzzyAI?style=social&color=white)](https://github.com/cyberark/FuzzyAI/stargazers)  
   CyberArk's open-source automated LLM fuzzer implementing diverse jailbreak and adversarial mutation techniques to evaluate AI application resilience.
 
-- **[Rebuff](https://github.com/protectai/rebuff)** [![GitHub stars](https://img.shields.io/github/stars/protectai/rebuff?style=social&color=white)](https://github.com/protectai/rebuff/stargazers)  
+- **[Rebuff](https://github.com/protectai/rebuff)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/rebuff?style=social&color=white)](https://github.com/protectai/rebuff/stargazers)  
   Multi-layered self-hardening prompt injection detection framework featuring heuristics, LLM-based detection, vectorDB matching, and canary tokens.
 
-- **[Promptmap2](https://github.com/utkusen/promptmap)** [![GitHub stars](https://img.shields.io/github/stars/utkusen/promptmap?style=social&color=white)](https://github.com/utkusen/promptmap/stargazers)  
+- **[Promptmap2](https://github.com/utkusen/promptmap)** [![GitHub_Stars](https://img.shields.io/github/stars/utkusen/promptmap?style=social&color=white)](https://github.com/utkusen/promptmap/stargazers)  
   Open-source vulnerability scanner that automatically probes custom LLM applications to test system prompt leakage, rule bypasses, and unauthorized actions.
 
-- **[ModelScan (Protect AI)](https://github.com/protectai/modelscan)** [![GitHub stars](https://img.shields.io/github/stars/protectai/modelscan?style=social&color=white)](https://github.com/protectai/modelscan/stargazers)  
+- **[ModelScan (Protect AI)](https://github.com/protectai/modelscan)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/modelscan?style=social&color=white)](https://github.com/protectai/modelscan/stargazers)  
   Open-source model serialization scanner that inspects PyTorch, TensorFlow, Keras, and Pickle artifacts for arbitrary code execution and supply-chain backdoors before loading.
 
-- **[Fickling](https://github.com/trailofbits/fickling)** [![GitHub stars](https://img.shields.io/github/stars/trailofbits/fickling?style=social&color=white)](https://github.com/trailofbits/fickling/stargazers)  
+- **[Fickling](https://github.com/trailofbits/fickling)** [![GitHub_Stars](https://img.shields.io/github/stars/trailofbits/fickling?style=social&color=white)](https://github.com/trailofbits/fickling/stargazers)  
   Trail of Bits' Python pickle decompiler and static analyzer built to detect malicious payloads hidden inside serialized machine learning models.
 
-- **[Vigil LLM](https://github.com/deadbits/vigil-llm)** [![GitHub stars](https://img.shields.io/github/stars/deadbits/vigil-llm?style=social&color=white)](https://github.com/deadbits/vigil-llm/stargazers)  
+- **[Vigil LLM](https://github.com/deadbits/vigil-llm)** [![GitHub_Stars](https://img.shields.io/github/stars/deadbits/vigil-llm?style=social&color=white)](https://github.com/deadbits/vigil-llm/stargazers)  
   Open-source security scanner utilizing vector similarity, transformer classifiers, and heuristics to detect prompt injections, jailbreaks, and risky LLM inputs.
 
-- **[Microsoft PyRIT](https://github.com/Azure/PyRIT)** [![GitHub stars](https://img.shields.io/github/stars/Azure/PyRIT?style=social&color=white)](https://github.com/Azure/PyRIT/stargazers)  
+- **[Microsoft PyRIT](https://github.com/Azure/PyRIT)** [![GitHub_Stars](https://img.shields.io/github/stars/Azure/PyRIT?style=social&color=white)](https://github.com/Azure/PyRIT/stargazers)  
   Python Risk Identification Tool for generative AI enabling security teams to automate multi-turn adversarial red-teaming campaigns and score model vulnerabilities.
 
 
